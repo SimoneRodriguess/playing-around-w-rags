@@ -1,0 +1,4 @@
+Flash Attention is a fast and memory-efficient exact attention algorithm.
+It avoids reading and writing the full NxN attention matrix to HBM (GPU memory).
+Instead it computes attention in tiles, keeping intermediate results in SRAM.
+This reduces memory from O(N^2) to O(N) and gives 2-4x speedup on transformers.
